@@ -5,15 +5,15 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)**. Actualmente 
 ## Tech Stack
 
 **Lenguajes**  
-![Java](https://img.shields.io/badge/Java-1B1F23?style=flat-square&logo=openjdk&logoColor=%23ED8B00)
+<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" height="56" alt="Java" /></a>
 
 **Web y bases de datos**  
-![HTML5](https://img.shields.io/badge/HTML5-1B1F23?style=flat-square&logo=html5&logoColor=%23E34F26)
-![CSS](https://img.shields.io/badge/CSS3-1B1F23?style=flat-square&logo=css3&logoColor=%231572B6)
-![MySQL](https://img.shields.io/badge/MySQL-1B1F23?style=flat-square&logo=mysql&logoColor=%234479A1)
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="56" alt="HTML5" /></a>
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="56" alt="CSS3" /></a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="56" alt="MySQL" /></a>
 
 **Herramientas**  
-![GitHub](https://img.shields.io/badge/GitHub-1B1F23?style=flat-square&logo=github&logoColor=white)
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="56" alt="GitHub" /></a>
 
 ## Proyectos destacados
 

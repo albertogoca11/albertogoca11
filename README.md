@@ -5,15 +5,15 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)**. Actualmente 
 ## Tech Stack
 
 **Lenguajes**  
-![Java](https://img.shields.io/badge/Java-555555?style=flat-square&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1B1F23?style=flat-square&logo=openjdk&logoColor=%23ED8B00)
 
 **Web y bases de datos**  
-![HTML5](https://img.shields.io/badge/HTML5-555555?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-555555?style=flat-square&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-555555?style=flat-square&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-1B1F23?style=flat-square&logo=html5&logoColor=%23E34F26)
+![CSS](https://img.shields.io/badge/CSS3-1B1F23?style=flat-square&logo=css3&logoColor=%231572B6)
+![MySQL](https://img.shields.io/badge/MySQL-1B1F23?style=flat-square&logo=mysql&logoColor=%234479A1)
 
 **Herramientas**  
-![GitHub](https://img.shields.io/badge/GitHub-555555?style=flat-square&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-1B1F23?style=flat-square&logo=github&logoColor=white)
 
 ## Proyectos destacados
 

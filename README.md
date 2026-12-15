@@ -24,4 +24,4 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma (DAM)**. Actualmente 
 
 ## Contacto
 
-[GitHub](https://github.com/albertogoca11) [Mail](albertogzcast@gmail.com) [LinkedIn](https://www.linkedin.com/in/alberto-gonz%C3%A1lez-casta%C3%B1o-304684359/)
+[GitHub](https://github.com/albertogoca11)       [Mail](albertogzcast@gmail.com)       [LinkedIn](https://www.linkedin.com/in/alberto-gonz%C3%A1lez-casta%C3%B1o-304684359/)
